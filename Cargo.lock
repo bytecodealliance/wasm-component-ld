@@ -391,9 +391,9 @@ checksum = "06abde3611657adf66d383f00b093d7faecc7fa57071cce2578660c9f1010821"
 
 [[package]]
 name = "wasi-preview1-component-adapter-provider"
-version = "51.0.1"
+version = "52.0.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3a9727307af907eb1102f5ffe7390a59f9491f67a01750fdba0f52408df14308"
+checksum = "143416c0aa4c5dd1cf3b896b9f3858208a7aa24628854959a845a14646a5d786"
 
 [[package]]
 name = "wasm-component-ld"
